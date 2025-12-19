@@ -2,7 +2,7 @@
 # Reconnect Cooler Master Mice Dongle
 
 # Find the device by name
-DEVICE_INFO=$(lsusb | grep "Cooler Master Co., Ltd. Cooler Master Mice Dongle")
+DEVICE_INFO=$(lsusb | grep "Cooler Master Co., Ltd. MM731 Hybrid Mouse")
 if [ -z "$DEVICE_INFO" ]; then
     echo "Device not found."
     exit 1
